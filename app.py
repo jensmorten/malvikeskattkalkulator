@@ -79,7 +79,7 @@ with kol_kd:
 st.sidebar.header("⚙️ Justering av satsar")
 
 # --- Rødt sine foreslåtte verdier ---
-RODT_BOLIG = 2.9
+RODT_BOLIG = 2.8
 RODT_NAERING = 5.0
 RODT_BUNN = 1200000
 
